@@ -1,15 +1,37 @@
 = Installing PiAware Tools =
 
+== Download PiAware Tools ==
+The PiAware Tools are available from GitHub. Change to the directory where you want to install the source code. The following command will retrieve the source code.
+```
+git clone https://github.com/diggybell/piaware-tools.git
+```
+This will create a source directory called piaware-tools. You will need to know this directory in
+later steps.
+
 == Set Up Your System ==
 PiAware Tools were designed to require a basic set of packages on your system prior to installation. Most Linux systems
 will already have most of the requirements installed.
 
-== Download PiAware Tools ==
-The PiAware Tools are available from GitHub. The following command will retrieve the source code.
+== System Requirements ==
+PiAware Tools requires that you have PHP installed on your system. This can be done using the package manager on your
+Linux distribution if it is not already installed.
+
+For Rasbian (or other Debian) installation, use the following command.
 ```
-git clone https://github.com/diggybell/piaware-tools.git
+sudo apt install php
 ```
-This will create a source directory called piaware-tools.
+For RedHat compatible installation, use the following command.
+```
+sudo def install php
+```
+
+=== Configuring PHP ===
+PHP utilizes a configuration file in /etc/php.ini to set system-specific settings for PHP. There is
+one entry in this file called include_path that needs to be modified. Locate that line and add the
+the path to a directory under your PiAware Tools installation.
+```
+include_path=".:<path to PiAware Tools>/DigTech/lib"
+```
 
 == Configuring Your System ==
 

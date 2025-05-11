@@ -14,7 +14,7 @@ php adsb-update.php
 === Options ===
 None
 
-=== CRON Automation ===
+== CRON Automation ==
 The script should be integrated with CRON to provide continuous updates to the data set. The following entry will run the script
 at 15 and 45 minutes after the hour.
 

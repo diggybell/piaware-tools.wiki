@@ -42,16 +42,11 @@ This utility should be integrated with CRON to provide a daily update of the FAA
 # download the current faa database and extract files
 30 1 * * * cd <path to faa data>; wget https://registry.faa.gov/database/ReleasableAircraft.zip; unzip -j ReleasableAircraft.zip
 # import the master icao/n-number table
-0 2 * * * cd <path to piaware-tools>; php faa-import --truncate --import --directory=<path to aircraft-history.json> --file=MASTER.txt > mysql faa
+0 2 * * * cd <path to piaware-tools>/utility; php faa-import --truncate --import --directory=<path to faa data> --file=MASTER.txt > mysql faa
 # import the aircraft reference data
-0 2 * * * cd <path to piaware-tools>; php faa-import --truncate --import --directory=<path to aircraft-history.json> --file=ACFTREF.txt > mysql faa
+0 2 * * * cd <path to piaware-tools>/utility; php faa-import --truncate --import --directory=<path to faa data> --file=ACFTREF.txt > mysql faa
 # import the engine reference data
-0 2 * * * cd <path to piaware-tools>; php faa-import --truncate --import --directory=<path to aircraft-history.json> --file=ENGINE.txt > mysql faa
-```
-This utility also handles archival of the aircraft and altitude files. This should be run daily. It should be run just before midnight
-every night. The example below will execute the script at 23:55.
-```
-55 23 * * * cd <path to piaware-tools>/utility; php reader.php --archive
+0 2 * * * cd <path to piaware-tools>/utility; php faa-import --truncate --import --directory=<path to faa data> --file=ENGINE.txt > mysql faa
 ```
 Notes:
 # Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.

@@ -5,5 +5,16 @@
 == Usage ==
 
 === Options ===
-
+* --schema
+** Generate SQL to define tables based on FAA source data
+* --import
+** Generate SQL to import from FAA source data
+* --truncate
+** Generate SQL to truncate the table (ignored with --schema)
+* --directory<dir>
+** Directory containing FAA source data
+* --file=<filename>
+** The name of the file to import (case sensitive)
+* --help
+** Display this help
 === CRON Automation ===

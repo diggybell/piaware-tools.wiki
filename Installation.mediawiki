@@ -1,0 +1,35 @@
+= Installing PiAware Tools =
+
+== Set Up Your System ==
+PiAware Tools were designed to require a basic set of packages on your system prior to installation. Most Linux systems
+will already have most of the requirements installed.
+
+== Download PiAware Tools ==
+The PiAware Tools are available from GitHub. The following command will retrieve the source code.
+```
+git clone https://github.com/diggybell/piaware-tools.git
+```
+This will create a source directory called piaware-tools.
+
+== Configuring Your System ==
+
+=== Web Server ===
+PiAware Tools should be able to utilize Apache, NGINX, or LightHTTPD installations.
+
+==== Simple Method ====
+If you have a web server in /var/www/html, you can easily connect PiAware Tools by creating a symbolic link.
+```
+sudo ln -s <path to PiAware Tools>/piaware-tools
+```
+You should be able to access PiAware Tools using a URL similar to this.
+```
+http://<your host name or IP address>/piaware-tools
+
+or
+
+https://<your host name or IP address>/piaware-tools
+```
+==== Apache Web Server ====
+TBD
+
+

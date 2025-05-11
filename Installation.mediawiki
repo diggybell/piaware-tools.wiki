@@ -34,7 +34,27 @@ include_path=".:<path to PiAware Tools>/DigTech/lib"
 ```
 
 == Configuring Your System ==
+=== Creating Databases ===
+The PiAware Tools will update a MySQL/MariaDB database to store long term tracking information on aircraft
+and flights. These databases must be created as part of the installation.
+==== FAA Registration Database ====
+The required tables will be created by the [FAAImport|FAA Import] utility but the database must be created first. This
+can be down with the following commands.
+```
+$ mysql
+mysql> CREATE DATABASE faa;
+mysql> exit
+```
 
+==== PiAware Tools History Database ====
+One of the key features of PiAware Tools is the ability to extract information from the PiAware data for analysis. This
+is done using a MySQL/MariaDB database. Initial setup of PiAware Tools requires the creation of this database. The following
+commands will create and configure the database.
+```
+cd <path to piaware-tools>/sql
+mysql piaware < schema.sql
+mysql piaware < triggers.sql
+```
 === Web Server ===
 PiAware Tools should be able to utilize Apache, NGINX, or LightHTTPD installations.
 

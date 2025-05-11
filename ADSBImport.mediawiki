@@ -26,7 +26,7 @@ php adsb-import.php <options>
 *** This should be done at 23:55 each day
 * --help
 ** Display help information
-=== CRON Automation ===
+== CRON Automation ==
 This utility should be integrated with CRON to provide continuous updates. The following example will execute the script on the hour and 30 minutes past the hour.
 ```
 0,30 * * * * cd <path to piaware-tools>; scp <user>@<host or ip>:/run/dump1090-fa/* data; cd utility; php adsb-import.php --altitude; php adsb-import.php --aircraft

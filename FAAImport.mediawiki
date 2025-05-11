@@ -23,9 +23,9 @@ There are a number of command line options available to control execution of thi
 ** Generate SQL to import from FAA source data
 * --truncate
 ** Generate SQL to truncate the table (ignored with --schema)
-* --directory<dir>
+* --directory&lt;dir&gt;
 ** Directory containing FAA source data
-* --file=<filename>
+* --file=&lt;filename&gt;
 ** The name of the file to import (case sensitive)
 * --help
 ** Display this help

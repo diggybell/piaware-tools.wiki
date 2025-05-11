@@ -17,4 +17,5 @@ at 15 and 45 minutes after the hour.
 15,45 * * * * cd <path to piaware-tools>/utility; php adsb-update.php
 ```
 
-Note: Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.
+Notes:
+# Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.

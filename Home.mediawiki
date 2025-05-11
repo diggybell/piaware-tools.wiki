@@ -28,3 +28,8 @@ These instructions cover installation of PiAware Tools on a Linux system, includ
 installing the tools on a different host than your PiAware receiver.
 
 [[Installation|Details]]
+
+== Technical Documentation ==
+Full technical documentation on PiAware Tools is available at the link below.
+
+[https://doxygen.diggybell.com/piaware-tools Doxygen Documentation]

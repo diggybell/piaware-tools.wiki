@@ -61,3 +61,8 @@ is contained in the detailed instructions for the component.
 [[ADSBImport|ADSB Import]]
 
 [[ADSBUpdate|ADSB Update]]
+
+== Configuring DigTech Tools ==
+Full instructions for setting up the DigTech tools is available at this link.
+
+[https://github.com/diggybell/DigTech/wiki/Installation DigTech Installation]

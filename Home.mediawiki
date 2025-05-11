@@ -21,3 +21,17 @@ This utility is used to create SQL scripts to import the FAA Registry.
 
 
 [[FAAImport|Details]]
+
+=== Installation ===
+
+These instructions cover installation of PiAware Tools on a Linux system, including Raspberry Pi. I recommend
+installing the tools on a different host than your PiAware receiver.
+
+[[Installation|Details]]
+
+=== Administration ===
+
+Administration of PiAware tools can be done manually or automated via CRON. These instructions include fully
+automatic administration.
+
+[[Administration|Details]]

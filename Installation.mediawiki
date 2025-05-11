@@ -54,4 +54,10 @@ https://<your host name or IP address>/piaware-tools
 ==== Apache Web Server ====
 TBD
 
+== Setting Up CRON Tasks ==
+Some of the PiAware Tools components can be executed using CRON. The instructions for each of the components
+is contained in the detailed instructions for the component.
 
+[[ADSBImport|ADSB Import]]
+
+[[ADSBUpdate|ADSB Update]]

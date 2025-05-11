@@ -1,8 +1,11 @@
 = FAA Registry Import =
 
 == Description ==
+This utility can be used to create the SQL scripts required to create and update a copy of the FAA
+Registry database. This database is updated every business day and is available for download.
 
 == Usage ==
+There are a number of command line options available to control execution of this program.
 
 === Options ===
 * --schema

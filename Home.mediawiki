@@ -28,10 +28,3 @@ These instructions cover installation of PiAware Tools on a Linux system, includ
 installing the tools on a different host than your PiAware receiver.
 
 [[Installation|Details]]
-
-=== Administration ===
-
-Administration of PiAware tools can be done manually or automated via CRON. These instructions include fully
-automatic administration.
-
-[[Administration|Details]]

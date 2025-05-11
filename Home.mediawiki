@@ -1,0 +1,49 @@
+= PiAware Tools =
+A collection of utilities for extracting data from your PiAware feeder for offline analysis and reporting.
+
+== ADSB Import ==
+
+This utility is responsible for processing the PiAware history files retrieved from the feeder. It maintains
+the local aircraft history and minimum altitudes seen in each range ring.
+
+=== Options ===
+
+* --aircraft
+** Extract aircraft positions from history files
+** Convert the ICAO Hex Code to N-Number for US Aircraft
+** Determine the registration country 
+* --altitude
+** Extract the lowest altitude seen in each of the Cardinal Range Rings
+* --archive
+** Move the current aircraft and altitude history files to archive
+*** This should be done at 23:55 each day
+* --help
+** Display help information
+
+== ADSB Data Management ==
+
+This utility is responsible for processing the aircraft history file and updating
+the MySQL/MariaDB database.
+
+=== Options ===
+None
+
+== FAA Registry Import ==
+
+This utility is used to create SQL scripts to import the FAA Registry.
+
+=== FAA Download ===
+
+=== Options ===
+* --schema
+** Generate SQL to define tables based on FAA source data
+* --import
+** Generate SQL to import from FAA source data
+* --truncate
+** Generate SQL to truncate the table (ignored with --schema)
+* --directory<dir>
+** Directory containing FAA source data
+* --file=<filename>
+** The name of the file to import (case sensitive)
+* --help
+** Display this help

@@ -26,4 +26,7 @@ every night. The example below will execute the script at 23:55.
 ```
 55 23 * * * cd <path to piaware-tools>/utility; php reader.php --archive
 ```
-Note: Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.
+Notes:
+# Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.
+# Replace &lt;user&gt; with your user name on your PiAware feeder (you will need SSH keys from your data host to your PiAware)
+# Replace &lt;host or ip&gt; with the IP address or host name of your PiAware feeder.

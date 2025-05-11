@@ -30,4 +30,4 @@ There are a number of command line options available to control execution of thi
 * --help
 ** Display this help
 
-=== CRON Automation ===
+== CRON Automation ==

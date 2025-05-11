@@ -2,7 +2,16 @@
 
 == Description ==
 This utility can be used to create the SQL scripts required to create and update a copy of the FAA
-Registry database. This database is updated every business day and is available for download.
+Registry database. This database is updated every business day and is available for download. The
+database can be retrieved from this address.
+```
+https://registry.faa.gov/database/ReleasableAircraft.zip
+```
+This will retrieve ReleasableAircraft.zip to your computer. This file should be uncompressed using
+this command.
+```
+unzip ReleasableAircraft.zip
+```
 
 == Usage ==
 There are a number of command line options available to control execution of this program.

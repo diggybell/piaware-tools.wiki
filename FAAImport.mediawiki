@@ -19,11 +19,3 @@
 ** Display this help
 
 === CRON Automation ===
-The script should be integrated with CRON to provide continuous updates to the data set. The following entry will run the script
-at 15 and 45 minutes after the hour.
-
-```
-15,45 * * * * cd <path to piaware-tools>/utility; php adsb-update.php
-```
-
-Note: Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.

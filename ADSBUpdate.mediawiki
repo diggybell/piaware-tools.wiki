@@ -5,6 +5,11 @@ This utility is responsible for processing the aircraft history file and storing
 database.
 
 == Usage ==
+This utility can be run manually using the following commands
+```
+cd <path to piaware-tools>/utility
+php adsb-update.php
+```
 
 === Options ===
 None

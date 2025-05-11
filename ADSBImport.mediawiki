@@ -1,8 +1,18 @@
 = PiAware ADSB Import =
 
 == Description ==
+This utility is responsible for processing the PiAware history_*.json files retrieved from your PiAware
+feeder. PiAware cycles through the files once per hour. This utility should generally be run at least twice
+an hour to ensure all aircraft are captured. It can be run more frequently for faster refreshes.
+
+Note: Running this utility on a host other than your PiAware is recommended for more frequent updates.
 
 == Usage ==
+You can run this utility manually at any time. The following commands can be used.
+```
+cd <path to your PiAware Tools>/utility
+php adsb-import.php <options>
+```
 
 === Options ===
 * --aircraft

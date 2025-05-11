@@ -5,5 +5,15 @@
 == Usage ==
 
 === Options ===
-
+* --aircraft
+** Extract aircraft positions from history files
+** Convert the ICAO Hex Code to N-Number for US Aircraft
+** Determine the registration country 
+* --altitude
+** Extract the lowest altitude seen in each of the Cardinal Range Rings
+* --archive
+** Move the current aircraft and altitude history files to archive
+*** This should be done at 23:55 each day
+* --help
+** Display help information
 === CRON Automation ===

@@ -23,7 +23,7 @@ The script should be integrated with CRON to provide continuous updates to the d
 at 15 and 45 minutes after the hour.
 
 ```
-15,45 * * * * cd &lt;path to piaware-tools&gt;/utility; php adsb-update.php
+15,45 * * * * cd <path to piaware-tools>/utility; php adsb-update.php
 ```
 
 Note: Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.

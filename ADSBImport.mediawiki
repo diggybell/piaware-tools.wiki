@@ -10,7 +10,7 @@ Note: Running this utility on a host other than your PiAware is recommended for 
 == Usage ==
 You can run this utility manually at any time. The following commands can be used.
 ```
-cd <path to your PiAware Tools>/utility
+cd <path to piaware-tools>/utility
 php adsb-import.php <options>
 ```
 

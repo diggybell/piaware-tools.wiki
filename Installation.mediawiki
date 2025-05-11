@@ -19,7 +19,7 @@ PiAware Tools should be able to utilize Apache, NGINX, or LightHTTPD installatio
 ==== Simple Method ====
 If you have a web server in /var/www/html, you can easily connect PiAware Tools by creating a symbolic link.
 ```
-sudo ln -s <path to PiAware Tools>/piaware-tools
+sudo ln -s <path to PiAware Tools>/piaware-tools piaware-tools
 ```
 You should be able to access PiAware Tools using a URL similar to this.
 ```

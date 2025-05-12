@@ -19,6 +19,18 @@ This utility can be run manually using the following commands
 cd <path to piaware-tools>/utility
 php faa-update.php <options>
 ```
+The output from the utility will come to the screen by default. This output can either
+be redirected to a file, or passed to the MySQL/MariaDB command line utility. Both of
+these methods are shown below.
+
+'''
+php faa-import --truncate --import --directory=<path to faa data> --file=MASTER.txt > master.sql
+mysql faa < master.sql
+'''
+or
+```
+php faa-import --truncate --import --directory=<path to faa data> --file=MASTER.txt > mysql faa
+```
 
 There are a number of command line options available to control execution of this program.
 

@@ -23,11 +23,13 @@ The output from the utility will come to the screen by default. This output can 
 be redirected to a file, or passed to the MySQL/MariaDB command line utility. Both of
 these methods are shown below.
 
+==== Redirect to File ====
 ```
 php faa-import --truncate --import --directory=<path to faa data> --file=MASTER.txt > master.sql
 mysql faa < master.sql
 ```
-or
+
+==== Pass to MySQL/MariaDB Command Line Utility ====
 ```
 php faa-import --truncate --import --directory=<path to faa data> --file=MASTER.txt > mysql faa
 ```

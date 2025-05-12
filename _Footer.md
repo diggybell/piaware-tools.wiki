@@ -1,1 +1,1 @@
-Copyright 2025 &copy; Diggy Bell
+Copyright &copy; 2025 Diggy Bell

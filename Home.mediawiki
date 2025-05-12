@@ -19,10 +19,9 @@ the MySQL/MariaDB database.
 
 This utility is used to create SQL scripts to import the FAA Registry.
 
-
 [[FAAImport|Details]]
 
-=== Installation ===
+== Installation ==
 
 These instructions cover installation of PiAware Tools on a Linux system, including Raspberry Pi. I recommend
 installing the tools on a different host than your PiAware receiver.

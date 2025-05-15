@@ -39,6 +39,7 @@ There are a number of command line options available to control execution of thi
 === Options ===
 * --schema
 ** Generate SQL to define tables based on FAA source data
+*** REQUIRED the first time to create the database on your MySQL/MariaDB installation
 * --import
 ** Generate SQL to import from FAA source data
 * --truncate

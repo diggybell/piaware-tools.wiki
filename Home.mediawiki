@@ -1,5 +1,6 @@
 = PiAware Tools =
-A collection of utilities for extracting data from your PiAware feeder for offline analysis and reporting.
+A collection of utilities for extracting data from your PiAware feeder for offline analysis and reporting. A significant amount
+of data. I am collecting 50-60MB/day for the 2,000+ flights that I typically see every day.
 
 == ADSB Import ==
 

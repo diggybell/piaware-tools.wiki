@@ -85,6 +85,8 @@ is contained in the detailed instructions for the component.
 
 [[ADSBUpdate|ADSB Update]]
 
+[[FlightBuilder|Flight Builder]]
+
 [[FAAImport|FAA Import]]
 
 == Configuring DigTech Tools ==

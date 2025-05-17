@@ -1,0 +1,28 @@
+= PiAware Flight Builder =
+
+== Description ==
+This utility will process new positions for each aircraft and construct a virtual 'flight'. If a gap of 30 minutes
+is found between two sequential positions a new 'flight' will be created. The flight data will include the first/last
+time the aircraft was seen on that track.
+
+== Usage ==
+This utility can be run manually using the following commands
+```
+cd <path to piaware-tools>/utility
+php flight-builder.php
+```
+
+=== Options ===
+None
+
+== CRON Automation ==
+The script should be integrated with CRON to provide continuous updates to the data set. The following entry will run the script
+at 15 and 45 minutes after the hour.
+
+```
+5,35 * * * * cd <path to piaware-tools>/utility; php adsb-update.php
+```
+
+Notes:
+# Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.
+# This utility should be executed after [[ADSBUpdate|ADSB Update]]. The "5,35" in your CRON will ensure the timing is correct.

@@ -54,7 +54,10 @@ commands will create and configure the database.
 cd <path to piaware-tools>/sql
 mysql piaware < schema.sql
 mysql piaware < triggers.sql
+mysql faa < faa-classification-data.sql
+mysql faa < views.sql
 ```
+
 === Web Server ===
 PiAware Tools should be able to utilize Apache, NGINX, or LightHTTPD installations.
 

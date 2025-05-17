@@ -15,6 +15,14 @@ the MySQL/MariaDB database.
 
 [[ADSBUpdate|Details]]
 
+== Flight Track Builder ==
+
+This utility builds a virtual 'flight' based off of sequential positions until
+a 30 minute gap is found between positions. This gap will result in a new 'flight
+being created.
+
+[[FlightBuilder|Details]]
+
 == FAA Registry Import ==
 
 This utility is used to create SQL scripts to import the FAA Registry.

@@ -20,7 +20,7 @@ The script should be integrated with CRON to provide continuous updates to the d
 at 15 and 45 minutes after the hour.
 
 ```
-5,35 * * * * cd <path to piaware-tools>/utility; php adsb-update.php
+20,50 * * * * cd <path to piaware-tools>/utility; php flight-builder.php
 ```
 
 Notes:

@@ -25,4 +25,4 @@ at 15 and 45 minutes after the hour.
 
 Notes:
 # Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.
-# This utility should be executed after [[ADSBUpdate|ADSB Update]]. The "5,35" in your CRON will ensure the timing is correct.
+# This utility should be executed after [[ADSBUpdate|ADSB Update]]. The "20,50" in your CRON will ensure the timing is correct.

@@ -54,8 +54,10 @@ commands will create and configure the database.
 cd <path to piaware-tools>/sql
 mysql piaware < schema.sql
 mysql piaware < triggers.sql
-mysql faa < faa-classification-data.sql
+mysql piaware < functions.sql
 mysql faa < views.sql
+mysql faa < faa-classification-data.sql
+mysql faa < faa-adsb-quality-data.sql
 ```
 
 === Web Server ===

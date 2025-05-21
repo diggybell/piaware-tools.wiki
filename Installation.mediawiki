@@ -45,6 +45,11 @@ $ mysql
 mysql> CREATE DATABASE faa;
 mysql> exit
 ```
+After you have created this database you should populate the database with the FAA data set. This is done using the
+[[FAAImport|FAA Import]] utility.
+
+Note: You must populate the database before creating the PiAware database. Several of the PiAware setup steps require
+that the FAA database exist first.
 
 ==== PiAware Tools History Database ====
 One of the key features of PiAware Tools is the ability to extract information from the PiAware data for analysis. This

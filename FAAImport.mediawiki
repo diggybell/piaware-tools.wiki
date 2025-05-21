@@ -34,6 +34,18 @@ mysql faa < master.sql
 php faa-import --truncate --import --directory=<path to faa data> --file=MASTER.txt > mysql faa
 ```
 
+==== Initial Database Creation ====
+Using the methods described above, you will need to populate the initial database using data from three
+of the files contained in the FAA registry download. These files are listed below.
+
+* MASTER.txt
+** This file contains the master N-Number registration data
+* ACFTREF.txt
+** This file contains the list of aircraft models
+* ENGINE.txt
+** This file contains the list of engine models
+
+
 There are a number of command line options available to control execution of this program.
 
 === Options ===

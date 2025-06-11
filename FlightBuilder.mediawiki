@@ -16,13 +16,4 @@ php flight-builder.php
 None
 
 == CRON Automation ==
-The script should be integrated with CRON to provide continuous updates to the data set. The following entry will run the script
-at 15 and 45 minutes after the hour.
-
-```
-20,50 * * * * cd <path to piaware-tools>/utility; php flight-builder.php
-```
-
-Notes:
-# Replace &lt;path to piaware-tools&gt; with the base path where you installed PiAware Tools.
-# This utility should be executed after [[ADSBUpdate|ADSB Update]]. The "20,50" in your CRON will ensure the timing is correct.
+CRON integration is handled by the update-5min.sh script located in the ./cron directory under you PiAware Tools installation.

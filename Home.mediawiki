@@ -2,6 +2,11 @@
 A collection of utilities for extracting data from your PiAware feeder for offline analysis and reporting. A significant amount
 of data is collected by the system each day. I am collecting 50-60MB/day for the 2,000+ flights that I typically see every day.
 
+== Key Concepts ==
+A collection of things that are good to know about ADS-B and this system.
+
+[[KeyConcepts|Details]]
+
 == ADSB Import ==
 
 This utility is responsible for processing the PiAware history files retrieved from the feeder. It maintains

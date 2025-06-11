@@ -70,31 +70,32 @@ php dashboard-builder.php <options>
 |The number of flights created for each category over the past 7 days
 |-
 |flttop10a1
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category A1 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category A1 over the past 7 days
 |-
 |flttop10a2
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category A2 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category A2 over the past 7 days
 |-
 |flttop10a3
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category A3 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category A3 over the past 7 days
 |-
 |flttop10a4
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category A4 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category A4 over the past 7 days
 |-
 |flttop10a5
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category A5 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category A5 over the past 7 days
 |-
 |flttop10a6
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category A6 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category A6 over the past 7 days
 |-
 |flttop10a7
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category A7 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category A7 over the past 7 days
 |-
 |flttop10b1
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category B1 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category B1 over the past 7 days
 |-
 |flttop10b2
-|The top 10 number of flights for each aircraft make/model seen in ADS-B category B2 over the past 7 days
+|The top 10 aircraft make/model flights seen in ADS-B category B2 over the past 7 days
 |}
+
 == CRON Automation ==
 CRON integration is handled by the update-5min.sh script located in the ./cron directory under you PiAware Tools installation.

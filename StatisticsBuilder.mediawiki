@@ -1,1 +1,19 @@
-= Statistics Builder =
+= PiAware Statistics Builder =
+
+== Description ==
+This utility is responsible for gathering all of the statistics that are displayed on the dashboard. It executes a number of queries and creates an associative array containing the statistics data. This array is then written out to a JSON file. This file is then used by dashboard-builder.php to create the dynamic HTML pieces the dashboard then displays.
+
+== Usage ==
+You can run this utility manually at any time. The following commands can be used.
+```
+cd <path to piaware-tools>/utility
+php statistics-builder.php
+```
+
+Note: The dashboard will not refresh until dashboard-builder.php is used to create the content.
+
+=== Options ===
+None
+
+== CRON Automation ==
+CRON integration is handled by the update-5min.sh script located in the ./cron directory under you PiAware Tools installation.

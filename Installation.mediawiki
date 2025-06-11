@@ -98,7 +98,8 @@ I run my dashboard on a local VM and on a public site (https://piaware-tools.dig
 </VirtualHost>
 ```
 
-The AliasMatch directive is used for the PiAware Tools REST API. There is currently only a single API available called healthcheck. This API requires an HTTP Basic Auth header
+The AliasMatch directive is used for the PiAware Tools REST API. There is currently only a single API available called healthcheck.
+
 == Setting Up CRON Tasks ==
 Some of the PiAware Tools components can be executed using CRON. The instructions for each of the components
 is contained in the detailed instructions for the component.

@@ -1,0 +1,18 @@
+= Key Concepts =
+The design of PiAware Tools required coming up with the best way of organizing the data being processed. There were some design decisions made that implicitly create some unique concepts. This section will capture these and hopefully make them easier to understand.
+
+== PiAware Tools ==
+
+=== What is an Aircraft? ===
+PiAware Tools gets data from the PiAware receiver with a unique identifier of the aircraft's ICAO Hex (Mode S Code Hex) that uniquely identifies the aircraft. PiAware Tools takes uses Hex code and the reported ADS-B Category to insert or update an Aircraft in the database. 
+
+=== What is a Flight Track (Position)? ===
+The position information is used to insert or update a Flight Track record. Each Flight Track record is initially marked as not linked to a Flight.
+
+=== Creating Flights ===
+PiAware Tools looks for all of the unlinked Flight Track records and the last Flight for a target Aircraft. If the current Flight Track is within 30 minutes of the previous Flight Track, it is linked to the existing Flight. If there is more than a 30 minute period between the two Flight Tracks, a new Flight is created.
+
+=== What is a Flight? ===
+The Flight Track linking results in a "Virtual Flight" that may not include the departure or arrival, but will track the Flight as it moves through the coverage range of the PiAware receiver. The Flight captures the reported flight number and the first and last times the Flight was updated.
+
+== ADS-B ==

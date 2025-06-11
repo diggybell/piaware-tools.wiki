@@ -12,10 +12,11 @@ later steps.
 PiAware Tools were designed to require a basic set of packages on your system prior to installation. Most Linux systems
 will already have most of the requirements installed.
 
-== System Requirements ==
+=== Setup PHP ===
 PiAware Tools requires that you have PHP installed on your system. This can be done using the package manager on your
 Linux distribution if it is not already installed.
 
+==== Installing PHP ====
 For Rasbian (or other Debian) installation, use the following command.
 ```
 sudo apt install php
@@ -24,8 +25,7 @@ For RedHat compatible installation, use the following command.
 ```
 sudo dnf install php
 ```
-
-=== Configuring PHP ===
+==== Configuring PHP ====
 PHP utilizes a configuration file in /etc/php.ini to set system-specific settings for PHP. There is
 one entry in this file called include_path that needs to be modified. Locate that line and add the
 the path to a directory under your PiAware Tools installation.
@@ -34,10 +34,29 @@ include_path=".:<path to PiAware Tools>/lib:<path to PiAware Tools>/DigTech/lib"
 ```
 
 Some of the PiAware Tools scripts do process a large volume of data. The PHP memory_limit setting in /etc/php.ini may need to be increased to 256MB.
-== Configuring Your System ==
-=== Creating Databases ===
+
+=== Setup MySQL/MariaDB ===
 The PiAware Tools will update a MySQL/MariaDB database to store long term tracking information on aircraft
-and flights. These databases must be created as part of the installation.
+and flights. These databases must be created as part of the installation. You should also look at the MySQL/MariaDB suggested settings.
+==== Installing MySQL/MariaDB ====
+For Rasbian (or other Debian) installation, use the following command.
+```
+sudo apt install mariadb-server (or mysql-server)
+sudo apt install mariadb (or mysql)
+```
+For RedHat compatible installation, use the following command.
+```
+sudo dnf install mariadb.server (or mysql-server)
+sudo def install mariadb (or mysql)
+```
+==== Configuring MySQL/MariaDB ====
+There are two settings that you may want to adjust to keep your database running smoothly. These two options should be added to the MySQL or MariaDB server configuration.
+```
+innodb_file_per_table = 1
+innodb_buffer_pool_size = 1G
+```
+You will want to adjust the buffer pool size based on the size of your database and the amount of memory in your system. The general philosophy for memory and database is that they are going to want it all and then some.
+
 ==== FAA Registration Database ====
 The required tables will be created by the [FAAImport|FAA Import] utility but the database must be created first. This
 can be down with the following commands.

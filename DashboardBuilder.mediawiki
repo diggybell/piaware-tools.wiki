@@ -11,7 +11,7 @@ php dashboard-builder.php <options>
 
 === Options ===
 * --section
-** Extract aircraft positions from history files
+** The content section to be generated
 * --help
 ** Display help information
 

@@ -98,19 +98,26 @@ I run my dashboard on a local VM and on a public site (https://piaware-tools.dig
 </VirtualHost>
 ```
 
-The AliasMatch directive is used for the PiAware Tools REST API. There is currently only a single API available called healthcheck.
+The AliasMatch directive is used for the PiAware Tools REST API. There is currently only a single API available called healthcheck. Calling this API requires an HTTP Basic Auth header with a user name of 'user' and a password of 'password'. Obviously you want to change those or integrate your own authorization sub-system as needed.
+
+The URI to call the healthcheck service would be similar to the one below.
+```
+GET https://piaware.diggyabi.com/api/v1/healthcheck
+```
+The API will return a JSON document with status information for the host, web server, database, and PHP version.
 
 == Setting Up CRON Tasks ==
-Some of the PiAware Tools components can be executed using CRON. The instructions for each of the components
-is contained in the detailed instructions for the component.
+Some of the PiAware Tools components should be executed using CRON. The CRON integration is done via shell scripts that are called based on the CRON scheduler. There is a 5-minute update script in the cron directory under your PiAware Tools installation. Integrating this script into cron is as simple as adding one line to your crontab.
 
-[[ADSBImport|ADSB Import]]
-
-[[ADSBUpdate|ADSB Update]]
-
-[[FlightBuilder|Flight Builder]]
-
-[[FAAImport|FAA Import]]
+To edit your crontab use the following command.
+```
+crontab -e
+```
+Add the following line to the file.
+```
+*/5 * * * * <path to piaware-tools>/cron/update-5min.sh
+```
+Save the file and exit. You now have PiAware Tools running automatically.
 
 == Configuring DigTech Tools ==
 Full instructions for setting up the DigTech tools is available at this link.

@@ -1,1 +1,100 @@
-= Dashboard Builder =
+= PiAware Dashboard Builder =
+
+== Description ==
+This utility creates the various HTML content components that are used by the dashboard.
+== Usage ==
+You can run this utility manually at any time. The following commands can be used.
+```
+cd <path to piaware-tools>/utility
+php dashboard-builder.php <options>
+```
+
+=== Options ===
+* --section
+** Extract aircraft positions from history files
+* --help
+** Display help information
+
+==== Available Section Options ====
+{|
+|-
+|totals
+|The total aircraft/flight/flight_track counts
+|-
+|process
+|The status of the PiAware Tools data processes
+|-
+|aircraft
+|The number of aircraft created/modified in the past 7 days
+|-
+|flights
+|The number of flights created/modified in the past 7 days
+|-
+|tracks
+|The number of flight positions/tracks created/modified in the past 7 days
+|-
+|adsb
+|The total number of aircraft in each of the ADS-B categories
+|-
+|country
+|The top 10 number of aircraft registered by country
+|-
+|top10a1
+|The top 10 aircraft makes/models seen in ADS-B category A1
+|-
+|top10a2
+|The top 10 aircraft makes/models seen in ADS-B category A2
+|-
+|top10a3
+|The top 10 aircraft makes/models seen in ADS-B category A3
+|-
+|top10a4
+|The top 10 aircraft makes/models seen in ADS-B category A4
+|-
+|top10a5
+|The top 10 aircraft makes/models seen in ADS-B category A5
+|-
+|top10a6
+|The top 10 aircraft makes/models seen in ADS-B category A6
+|-
+|top10a7
+|The top 10 aircraft makes/models seen in ADS-B category A7
+|-
+|top10b1
+|The top 10 aircraft makes/models seen in ADS-B category B1
+|-
+|top10b2
+|The top 10 aircraft makes/models seen in ADS-B category B2
+|-
+|fltcat
+|The number of flights created for each category over the past 7 days
+|-
+|flttop10a1
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category A1 over the past 7 days
+|-
+|flttop10a2
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category A2 over the past 7 days
+|-
+|flttop10a3
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category A3 over the past 7 days
+|-
+|flttop10a4
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category A4 over the past 7 days
+|-
+|flttop10a5
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category A5 over the past 7 days
+|-
+|flttop10a6
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category A6 over the past 7 days
+|-
+|flttop10a7
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category A7 over the past 7 days
+|-
+|flttop10b1
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category B1 over the past 7 days
+|-
+|flttop10b2
+|The top 10 number of flights for each aircraft make/model seen in ADS-B category B2 over the past 7 days
+|}
+== CRON Automation ==
+CRON integration is handled by the update-5min.sh script located in the ./cron directory under you PiAware Tools installation.

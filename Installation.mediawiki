@@ -117,7 +117,7 @@ I run my dashboard on a local VM and on a public site (https://piaware-tools.dig
 </VirtualHost>
 ```
 
-The AliasMatch directive is used for the PiAware Tools REST API. There is currently only a single API available called healthcheck. Calling this API requires an HTTP Basic Auth header with a user name of 'user' and a password of 'password'. Obviously you want to change those or integrate your own authorization sub-system as needed.
+The AliasMatch directive is used for the PiAware Tools REST API. There is currently only a single API available called healthcheck. Calling this API requires an HTTP Basic Auth header with a user name of 'user' and a password of 'password'. Obviously you want to change those or integrate your own authorization sub-system as needed. The DigTech DigTech\REST\Client class is useful for calling APIs.
 
 The URI to call the healthcheck service would be similar to the one below.
 ```

@@ -22,4 +22,4 @@ There are some interesting characteristics of ADS-B data that are important to u
 In some cases there may be invalid or incorrect data being emitted from a receiver. One example is the ADS-B Category. This is a configuration parameter in the ADS-B unit that can be set incorrectly. Another example is the flight number which may contain unexpected data. As of this writing there are two fixed-wing aircraft reporting as Gliders or Balloons.
 
 === How Far Can Data Be Received? ===
-Since ADS-B is a form of radio it receives in a straight line. As an aircraft moves farther from the radio the altitude at which the radio can receive data increases. The PiAware Tools Minimum Altitude chart is a surfacing those altitudes.
+Since ADS-B is a form of radio it receives in a straight line. As an aircraft moves farther from the radio the altitude at which the radio can receive data increases. The PiAware Tools Minimum Altitude chart is surfacing those altitudes.

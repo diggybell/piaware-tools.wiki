@@ -80,6 +80,7 @@ mysql piaware < schema.sql
 mysql piaware < triggers.sql
 mysql piaware < functions.sql
 mysql faa < views.sql
+mysql faa < faa_indexes.sql
 mysql faa < faa-classification-data.sql
 mysql faa < faa-adsb-quality-data.sql
 ```

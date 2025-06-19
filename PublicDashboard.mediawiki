@@ -1,0 +1,26 @@
+== Public Dashboard ==
+
+I run my PiAware Tools system on a protected server inside of my environment. I can always access my dashboard using the internal
+host/IP. But I thought it would be nice if the dashboard could also be viewed publicly. It is very easy to mirror the dashboard. Here's
+how to do it.
+
+=== Create The Server ===
+
+You can use any web server that supports PHP, even a basic shared host. The dashboard is a simple single-page application that is
+refreshing static HTML components so the load on a server is very low. Choose whichever method you would like to use and create the
+web site.
+
+=== Copy The Software ===
+
+The PiAware Tools ./www directory contains everything that is needed for the dashboard. Copy this entire directory structure to
+your public server. The web server should now be serving up the PiAware Tools dashboard but the content will be static until
+the next step
+
+=== Copy HTML Components to Public Server ===
+
+The last step is to set up a CRON task to copy your local ./www/data directory to your public server. I update my public data every
+5 minutes to match the main PiAware Tools CRON processing.
+
+=== Tell The World! ===
+
+Drop a note in Annoucements when you have your public dashboard running so others can see what is going on.

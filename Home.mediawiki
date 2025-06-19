@@ -56,6 +56,12 @@ This utility is used to create SQL scripts to import the FAA Registry.
 
 [[FAAImport|Details]]
 
+== External PiAware Tools Dashboard ==
+
+It is simple to setup a mirror of your Dashboard on a public server. Here's how to do it.
+
+[[PublicDashboard|Public Dashboard]]
+
 == Installation ==
 
 These instructions cover installation of PiAware Tools on a Linux system, including Raspberry Pi. I recommend

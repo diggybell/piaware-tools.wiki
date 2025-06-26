@@ -18,7 +18,7 @@ the next step
 
 === Copy HTML Components to Public Server ===
 
-The last step is to set up a CRON task to copy your local ./www/data directory to your public server. I update my public data every
+The last step is to set up a CRON task to copy your local ./www/graphs directory to your public server. I update my public data every
 5 minutes to match the main PiAware Tools CRON processing.
 
 === Tell The World! ===

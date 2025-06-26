@@ -4,10 +4,10 @@ The design of PiAware Tools required coming up with the best way of organizing t
 == PiAware Tools ==
 
 === What is an Aircraft? ===
-PiAware Tools gets data from the PiAware receiver with a unique identifier of the aircraft's ICAO Hex (Mode S Code Hex) that uniquely identifies the aircraft. PiAware Tools takes uses Hex code and the reported ADS-B Category to insert or update an Aircraft in the database. 
+PiAware Tools gets data from the PiAware receiver with a unique identifier of the aircraft's ICAO Hex (Mode S Code Hex) that uniquely identifies the aircraft. PiAware Tools takes uses the Hex code and the reported ADS-B Category to insert or update an Aircraft in the database. 
 
 === What is a Flight Track (Position)? ===
-The position information is used to insert or update a Flight Track record. Each Flight Track record is initially marked as not linked to a Flight.
+The basic data received from the PiAware receiver is a position report for an aircraft. The position information is used to insert or update a Flight Track record including several computed attributes. Each Flight Track record is initially marked as not linked to a Flight.
 
 === Creating Flights ===
 PiAware Tools looks for all of the unlinked Flight Track records and the last Flight for a target Aircraft. If the current Flight Track is within 30 minutes of the previous Flight Track, it is linked to the existing Flight. If there is more than a 30 minute period between the two Flight Tracks, a new Flight is created.
@@ -19,7 +19,7 @@ The Flight Track linking results in a "Virtual Flight" that may not include the 
 There are some interesting characteristics of ADS-B data that are important to understand.
 
 === Is the Data Always Correct? ===
-In some cases there may be invalid or incorrect data being emitted from a receiver. One example is the ADS-B Category. This is a configuration parameter in the ADS-B unit that can be set incorrectly. Another example is the flight number which may contain unexpected data. As of this writing there are two fixed-wing aircraft reporting as Gliders or Balloons.
+In some cases there may be invalid or incorrect data being emitted from a receiver. One example is the ADS-B Category. This is a configuration parameter in the ADS-B unit that can be set incorrectly. Another example is the flight number which may contain unexpected data. It is key to remember that aircraft that are farther away, or at lower altitudes, will not have as strong of an ADS-B signal. This can affect the data being reported.
 
 === How Far Can Data Be Received? ===
 Since ADS-B is a form of radio it receives in a straight line. As an aircraft moves farther from the radio the altitude at which the radio can receive data increases. The PiAware Tools Minimum Altitude chart is surfacing those altitudes.

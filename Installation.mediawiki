@@ -55,10 +55,10 @@ There are two settings that you may want to adjust to keep your database running
 innodb_file_per_table = 1
 innodb_buffer_pool_size = 1G
 ```
-You will want to adjust the buffer pool size based on the size of your database and the amount of memory in your system. The general philosophy for memory and database is that they are going to want it all and then some.
+You will want to adjust the buffer pool size based on the size of your database and the amount of memory in your system. The general philosophy for memory and databases is that they are going to want it all and then some.
 
 ==== FAA Registration Database ====
-The required tables will be created by the [FAAImport|FAA Import] utility but the database must be created first. This
+The required tables will be created by the [[FAAImport|FAA Import]] utility but the database must be created first. This
 can be down with the following commands.
 ```
 $ mysql

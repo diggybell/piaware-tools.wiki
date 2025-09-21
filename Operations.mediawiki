@@ -1,0 +1,26 @@
+=Theory of Operation=
+Processing of ADS-B data is separated into four major operations. This allows for maintenance of the database with no data loss.
+
+==Retrieval==
+The JSON data produced by the PiAware software is transferred from the Raspberry Pi to the backend database and processing. This retrieval  must run at least once an hour to prevent data loss.
+
+===Push===
+Data can be pushed to the backend host if it is accessible from the PiAware receiver.
+
+===Pull===
+Data can be pulled from the PiAware receiver if it is accessible from the backend host.
+
+==Aggregation==
+This operation reads the PiAware data and updates two history files maintained on the backend.
+
+===Aircraft Data===
+This file contains all aircraft and positions received during the current data. This data can be used to reconstruct the PiAware Tools database.
+
+===Altitude Data===
+This file contains minimum altitude data for aircraft in each cardinal direction and range ring.
+
+==Database Import==
+This operation utilizes the aircraft history file to store data in the PiAware Tools database.
+
+==Flight Processing==
+This operation analyzes position reports to build the virtual flights that are maintained by PiAware Tools.
